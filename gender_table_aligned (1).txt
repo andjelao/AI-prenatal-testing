@@ -1,0 +1,18 @@
+     sample  y_fraction  Y_MQgt0  total_MQgt0 sex_call Y_contig
+SRR15623894    0.000617     3797      6158553     MALE     chrY
+SRR15584103    0.000923  6172881         5697     MALE     chrY
+SRR15584101    0.000585  6216089         3637     MALE     chrY
+SRR15584110    0.001308  6150488         8047     MALE     chrY
+SRR15584248    0.000582  6201061         3610     MALE     chrY
+SRR15590774    0.001203  6118872         7363     MALE     chrY
+SRR15611196    0.000928  6201999         5753     MALE     chrY
+SRR15611205    0.000593  6240786         3703     MALE     chrY
+SRR15611197    0.000700  6187918         4329     MALE     chrY
+SRR15623898    0.001164  6176160         7189     MALE     chrY
+SRR15590777    0.000821  6216658         5106     MALE     chrY
+SRR15590778    0.000849  6218443         5281     MALE     chrY
+SRR15593636    0.001398  6202432         8673     MALE     chrY
+SRR15611204    0.001310  6164947         8075     MALE     chrY
+SRR15623895    0.000611  6202124         3788     MALE     chrY
+
+#sample genders
